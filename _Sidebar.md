@@ -1,14 +1,15 @@
-* [Home](https://github.com/RPFramework/RPFramework/wiki/)
+* [Home](https://github.com/EqualOwl/Aquamans-CQC/wiki)
 ***
-* [Installing RPFramework](https://github.com/RPFramework/RPFramework/wiki/Installing-RPFramework)
+* [Spawns](https://github.com/EqualOwl/Aquamans-CQC/wiki/Spawn-Locations)
+        *[Editing Current Locations]()
+        *[Adding New Locations]()
 ***
-* Core
-	* [Hotkeys](https://github.com/RPFramework/RPFramework/wiki/Hotkeys)
-	* [Trunk](https://github.com/RPFramework/RPFramework/wiki/Trunk)
+* [Virtual Vehicle Spawner](https://github.com/EqualOwl/Aquamans-CQC/wiki/Virtual-Vehicle-Spawner)
 ***
-* Modules
-	* [Module Documentation](https://github.com/RPFramework/RPFramework/wiki/Module-Documentation)
-	* [Installing modules](https://github.com/RPFramework/RPFramework/wiki/Installing-modules)
-	* [ShopSystem](https://github.com/RPFramework/RPFramework/wiki/ShopSystem)
+* [Magazines Menu](https://github.com/EqualOwl/Aquamans-CQC/wiki/Magazines-Menu)
+***
+* [Virtual Arsenal](https://github.com/EqualOwl/Aquamans-CQC/wiki/Virtual-Arsenal)
+***
+* [Help Menu](https://github.com/EqualOwl/Aquamans-CQC/wiki/Help-Menu)
 
 ***
